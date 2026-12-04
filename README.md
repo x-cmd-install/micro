@@ -38,22 +38,22 @@ Total: **27,958** lines of code across **267** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 30,054 · **Forks**: 1,414 · **Open issues**: 2,621 · **Contributors**: 341
+- **Stars**: 30,064 · **Forks**: 1,415 · **Open issues**: 2,621 · **Contributors**: 341
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 932 · **Open PRs**: 195 · **Closed issues**: 1905 · **Open issues**: 716 · **Commits**: 3580
+- **Releases**: 39 · **Merged PRs**: 932 · **Open PRs**: 196 · **Closed issues**: 1905 · **Open issues**: 716 · **Commits**: 3580
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 6 | 9 | 12 | 6 | 9 |
-| last60d | 2026-10-03 | 0 | 7 | 21 | 14 | 14 | 15 |
-| 90d | 2026-09-03 | 0 | 17 | 40 | 18 | 19 | 26 |
-| last180d | 2026-06-05 | 0 | 34 | 59 | 27 | 31 | 49 |
-| 360d | 2025-12-07 | 2 | 66 | 80 | 85 | 61 | 95 |
-| last720d | 2024-12-12 | 2 | 145 | 118 | 195 | 118 | 337 |
+| 30d | 2026-11-04 | 0 | 5 | 11 | 11 | 6 | 9 |
+| last60d | 2026-10-05 | 0 | 7 | 22 | 14 | 14 | 15 |
+| 90d | 2026-09-05 | 0 | 17 | 41 | 18 | 18 | 26 |
+| last180d | 2026-06-07 | 0 | 33 | 60 | 27 | 30 | 49 |
+| 360d | 2025-12-09 | 2 | 66 | 82 | 85 | 61 | 95 |
+| last720d | 2024-12-14 | 2 | 143 | 120 | 194 | 118 | 337 |
 
 ## Release assets
 
@@ -105,4 +105,4 @@ Install metadata for micro lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T23:59:55Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:25:24Z._
