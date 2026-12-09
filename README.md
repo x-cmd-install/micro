@@ -33,27 +33,27 @@ Total: **27,958** lines of code across **267** files in the top 5 languages.
 ## Release
 
 - **Latest**: `nightly` (2025-12-31)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-08
 - **Assets in release**: 36
 
 ## Popularity
 
-- **Stars**: 30,146 · **Forks**: 1,423 · **Open issues**: 2,621 · **Contributors**: 341
+- **Stars**: 30,158 · **Forks**: 1,423 · **Open issues**: 2,621 · **Contributors**: 342
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 932 · **Open PRs**: 203 · **Closed issues**: 1905 · **Open issues**: 716 · **Commits**: 3580
+- **Releases**: 39 · **Merged PRs**: 933 · **Open PRs**: 201 · **Closed issues**: 1905 · **Open issues**: 716 · **Commits**: 3581
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 4 | 17 | 9 | 5 | 6 |
-| last60d | 2026-10-09 | 0 | 7 | 29 | 14 | 13 | 14 |
-| 90d | 2026-09-09 | 0 | 16 | 45 | 18 | 16 | 24 |
-| last180d | 2026-06-11 | 0 | 32 | 66 | 26 | 30 | 48 |
-| 360d | 2025-12-13 | 2 | 66 | 88 | 81 | 61 | 95 |
-| last720d | 2024-12-18 | 2 | 142 | 123 | 193 | 118 | 335 |
+| 30d | 2026-11-09 | 0 | 5 | 15 | 9 | 5 | 7 |
+| last60d | 2026-10-10 | 0 | 8 | 27 | 14 | 13 | 15 |
+| 90d | 2026-09-10 | 0 | 17 | 41 | 18 | 16 | 25 |
+| last180d | 2026-06-12 | 0 | 33 | 64 | 26 | 30 | 49 |
+| 360d | 2025-12-14 | 1 | 67 | 86 | 80 | 61 | 96 |
+| last720d | 2024-12-19 | 2 | 143 | 121 | 193 | 118 | 336 |
 
 ## Release assets
 
@@ -105,4 +105,4 @@ Install metadata for micro lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:26:22Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:24:02Z._
