@@ -1,106 +1,29 @@
-- repo: kali_rolling
-  subrepo: main
-  srcname: micro
-  binnames:
-    - micro
-  visiblename: micro
-  version: 2.0.15
-  origversion: 2.0.15-3
-  status: newest
-  maintainers:
-    - utkarsh@debian.org
-  categories:
-    - misc
-- repo: chromebrew
-  srcname: micro
-  visiblename: micro
+- repo: stalix_dev
+  srcname: bin/micro
+  binname: bin/micro
+  visiblename: bin/micro
   version: 2.0.15
   origversion: null
   status: newest
-  summary: A modern and intuitive terminal-based text editor
-  licenses:
-    - MIT
-- repo: parrot
-  subrepo: parrot-updates/main
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
+- repo: debian_12
+  subrepo: bookworm/main
   srcname: micro
   binnames:
     - micro
   visiblename: micro
-  version: 2.0.14
-  origversion: 2.0.14-1
+  version: 2.0.11
+  origversion: 2.0.11-2
   status: outdated
   maintainers:
     - utkarsh@debian.org
-    - nilesh@debian.org
   categories:
     - misc
-- repo: nix_stable_24_05
-  srcname: micro
-  visiblename: micro
-  version: 2.0.13
-  origversion: null
-  status: outdated
-  summary: Modern and intuitive terminal-based text editor
-  maintainers:
-    - w@wdtz.org
-  licenses:
-    - MIT
-- repo: parrot
-  subrepo: parrot/main
-  srcname: micro
-  binnames:
-    - micro
-  visiblename: micro
-  version: 2.0.14
-  origversion: 2.0.14-1
-  status: outdated
-  maintainers:
-    - utkarsh@debian.org
-    - nilesh@debian.org
-  categories:
-    - misc
-- repo: pclinuxos
-  srcname: micro
-  visiblename: micro
-  version: 2.0.15
-  origversion: 2.0.15-1pclos2026
-  status: newest
-  summary: Command line text editor
-  categories:
-    - Editors
-- repo: pclinuxos
-  srcname: micro
-  visiblename: micro
-  version: 2.0.9
-  origversion: 2.0.9-1pclos2021
-  status: legacy
-  summary: Command line text editor
-  categories:
-    - Editors
-- repo: chimera
-  subrepo: user
-  srcname: micro
-  binname: micro
-  visiblename: micro
-  version: 2.0.15
-  origversion: 2.0.15-r7
-  status: newest
-  summary: Terminal-based text editor
-  licenses:
-    - MIT
-- repo: parabola
-  subrepo: extra
-  srcname: micro
-  binname: micro
-  visiblename: micro
-  version: 2.0.15
-  origversion: 2.0.15-3
-  status: newest
-  summary: Modern and intuitive terminal-based text editor
-  licenses:
-    - MIT
-- repo: pardus_21
-  subrepo: main
+- repo: debian_11
+  subrepo: bullseye/main
   srcname: micro
   binnames:
     - micro
@@ -122,43 +45,70 @@
   licenses:
     - JSON
     - MIT
-- repo: alpine_3_17
-  subrepo: community
-  srcname: micro
-  binname: micro-doc
-  visiblename: micro-doc
-  version: 2.0.11
-  origversion: 2.0.11-r10
-  status: outdated
-  summary: A modern and intuitive terminal-based text editor (documentation)
-  maintainers:
-    - justin.berthault@zaclys.net
-  licenses:
-    - MIT
-- repo: alpine_3_17
-  subrepo: community
-  srcname: micro
+- repo: chocolatey
   binname: micro
   visiblename: micro
   version: 2.0.11
-  origversion: 2.0.11-r10
+  origversion: null
   status: outdated
   summary: A modern and intuitive terminal-based text editor
-  maintainers:
-    - justin.berthault@zaclys.net
-  licenses:
-    - MIT
-- repo: artix
-  subrepo: world
+- repo: chromebrew
   srcname: micro
-  binname: micro
   visiblename: micro
   version: 2.0.15
-  origversion: 2.0.15-3
+  origversion: null
   status: newest
-  summary: Modern and intuitive terminal-based text editor
+  summary: A modern and intuitive terminal-based text editor
   licenses:
     - MIT
+- repo: nix_stable_24_11
+  srcname: micro
+  visiblename: micro
+  version: 2.0.14
+  origversion: null
+  status: outdated
+  summary: Modern and intuitive terminal-based text editor
+  maintainers:
+    - torres.anderson.85@protonmail.com
+    - pbsds@hotmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: micro
+  visiblename: micro
+  version: 2.0.14
+  origversion: null
+  status: outdated
+  summary: Modern and intuitive terminal-based text editor
+  maintainers:
+    - pbsds@hotmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: micro
+  visiblename: micro
+  version: 2.0.14
+  origversion: null
+  status: outdated
+  summary: Modern and intuitive terminal-based text editor
+  maintainers:
+    - pbsds@hotmail.com
+  licenses:
+    - MIT
+- repo: ubuntu_26_04
+  subrepo: resolute/universe
+  srcname: micro
+  binnames:
+    - micro
+  visiblename: micro
+  version: 2.0.15
+  origversion: 2.0.15-2
+  status: newest
+  maintainers:
+    - utkarsh@debian.org
+    - nilesh@debian.org
+  categories:
+    - universe/misc
 - repo: alpine_3_18
   subrepo: community
   srcname: micro
@@ -328,20 +278,47 @@
     - wanghao03@loongson.cn
   licenses:
     - MIT
-- repo: debian_11
-  subrepo: bullseye/main
+- repo: alpine_3_24
+  subrepo: community
+  srcname: micro
+  binname: micro-doc
+  visiblename: micro-doc
+  version: 2.0.15
+  origversion: 2.0.15-r7
+  status: newest
+  summary: Modern and intuitive terminal-based text editor (documentation)
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - MIT
+- repo: ubuntu_25_10
+  subrepo: questing/universe
   srcname: micro
   binnames:
     - micro
   visiblename: micro
-  version: 2.0.8
-  origversion: 2.0.8-1
+  version: 2.0.14
+  origversion: 2.0.14-1
   status: outdated
   maintainers:
     - utkarsh@debian.org
+    - nilesh@debian.org
   categories:
-    - misc
-- repo: alpine_3_24
+    - universe/misc
+- repo: alpine_3_25
+  subrepo: community
+  srcname: micro
+  binname: micro
+  visiblename: micro
+  version: 2.0.15
+  origversion: 2.0.15-r7
+  status: newest
+  summary: Modern and intuitive terminal-based text editor
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - MIT
+- repo: alpine_3_25
   subrepo: community
   srcname: micro
   binname: micro-doc
@@ -414,6 +391,17 @@
     - MIT/BSD/Apache-2.0/MPL-2.0
   categories:
     - Editors
+- repo: stalix
+  srcname: bin/micro
+  binname: bin/micro
+  visiblename: bin/micro
+  version: 2.0.15
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
 - repo: aosc
   srcname: app-editors/micro
   binname: micro
@@ -449,6 +437,28 @@
     - levitating@aur
   licenses:
     - MIT
+- repo: artix
+  subrepo: world
+  srcname: micro
+  binname: micro
+  visiblename: micro
+  version: 2.0.15
+  origversion: 2.0.15-3
+  status: newest
+  summary: Modern and intuitive terminal-based text editor
+  licenses:
+    - MIT
+- repo: chimera
+  subrepo: user
+  srcname: micro
+  binname: micro
+  visiblename: micro
+  version: 2.0.15
+  origversion: 2.0.15-r7
+  status: newest
+  summary: Terminal-based text editor
+  licenses:
+    - MIT
 - repo: chimera
   subrepo: user
   srcname: micro
@@ -471,26 +481,6 @@
   summary: Terminal-based text editor (manual pages)
   licenses:
     - MIT
-- repo: chocolatey
-  binname: micro
-  visiblename: micro
-  version: 2.0.11
-  origversion: null
-  status: outdated
-  summary: A modern and intuitive terminal-based text editor
-- repo: debian_12
-  subrepo: bookworm/main
-  srcname: micro
-  binnames:
-    - micro
-  visiblename: micro
-  version: 2.0.11
-  origversion: 2.0.11-2
-  status: outdated
-  maintainers:
-    - utkarsh@debian.org
-  categories:
-    - misc
 - repo: debian_13
   subrepo: trixie/main
   srcname: micro
@@ -598,22 +588,6 @@
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND JSON AND MIT AND MPL-1.1 AND MPL-2.0
   categories:
     - Unspecified
-- repo: fedora_39
-  subrepo: release
-  srcname: micro
-  binnames:
-    - micro
-    - micro-debuginfo
-    - micro-debugsource
-  visiblename: micro
-  version: 2.0.11
-  origversion: 2.0.11-6.fc39
-  status: outdated
-  summary: A modern and intuitive terminal-based text editor
-  licenses:
-    - MIT and ASL 2.0
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: release
   srcname: micro
@@ -647,29 +621,6 @@
   categories:
     - Unspecified
 - repo: fedora_42
-  subrepo: release
-  srcname: micro
-  binnames:
-    - micro
-    - micro-debuginfo
-    - micro-debugsource
-  visiblename: micro
-  version: 2.0.11
-  origversion: 2.0.11-10.fc41
-  status: legacy
-  summary: A modern and intuitive terminal-based text editor
-  licenses:
-    - MIT and ASL 2.0
-  categories:
-    - Unspecified
-- repo: homebrew
-  srcname: micro
-  visiblename: micro
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Modern and intuitive terminal-based text editor
-- repo: fedora_42
   subrepo: updates
   srcname: micro
   binnames:
@@ -683,6 +634,22 @@
   summary: A modern and intuitive terminal-based text editor
   licenses:
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND JSON AND MIT AND MPL-1.1 AND MPL-2.0
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: release
+  srcname: micro
+  binnames:
+    - micro
+    - micro-debuginfo
+    - micro-debugsource
+  visiblename: micro
+  version: 2.0.11
+  origversion: 2.0.11-10.fc41
+  status: legacy
+  summary: A modern and intuitive terminal-based text editor
+  licenses:
+    - MIT and ASL 2.0
   categories:
     - Unspecified
 - repo: fedora_43
@@ -770,11 +737,11 @@
   binname: micro
   visiblename: editors/micro
   version: 2.0.15
-  origversion: 2.0.15_13
+  origversion: 2.0.15_14
   status: newest
   summary: Modern and intuitive terminal-based text editor
   maintainers:
-    - lcook@freebsd.org
+    - ports@freebsd.org
   categories:
     - editors
 - repo: gentoo
@@ -828,6 +795,26 @@
   origversion: null
   status: newest
   summary: Modern and intuitive terminal-based text editor
+- repo: homebrew
+  srcname: micro
+  visiblename: micro
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Modern and intuitive terminal-based text editor
+- repo: kali_rolling
+  subrepo: main
+  srcname: micro
+  binnames:
+    - micro
+  visiblename: micro
+  version: 2.0.15
+  origversion: 2.0.15-3
+  status: newest
+  maintainers:
+    - utkarsh@debian.org
+  categories:
+    - misc
 - repo: kaos
   subrepo: apps
   srcname: micro
@@ -998,38 +985,15 @@
   summary: Modern and intuitive terminal-based text editor
   licenses:
     - spdx:MIT
-- repo: nix_stable_24_11
+- repo: nix_stable_24_05
   srcname: micro
   visiblename: micro
-  version: 2.0.14
+  version: 2.0.13
   origversion: null
   status: outdated
   summary: Modern and intuitive terminal-based text editor
   maintainers:
-    - torres.anderson.85@protonmail.com
-    - pbsds@hotmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: micro
-  visiblename: micro
-  version: 2.0.14
-  origversion: null
-  status: outdated
-  summary: Modern and intuitive terminal-based text editor
-  maintainers:
-    - pbsds@hotmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: micro
-  visiblename: micro
-  version: 2.0.14
-  origversion: null
-  status: outdated
-  summary: Modern and intuitive terminal-based text editor
-  maintainers:
-    - pbsds@hotmail.com
+    - w@wdtz.org
   licenses:
     - MIT
 - repo: nix_stable_26_05
@@ -1066,6 +1030,50 @@
   licenses:
     - MIT
 - repo: nix_stable_26_05
+  srcname: micro-with-xclip
+  visiblename: micro
+  version: 2.0.15
+  origversion: null
+  status: newest
+  summary: Modern and intuitive terminal-based text editor
+  maintainers:
+    - pbsds@hotmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: micro
+  visiblename: micro
+  version: 2.0.15
+  origversion: null
+  status: newest
+  summary: Modern and intuitive terminal-based text editor
+  maintainers:
+    - pbsds@hotmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: micro-full
+  visiblename: micro
+  version: 2.0.15
+  origversion: null
+  status: newest
+  summary: Modern and intuitive terminal-based text editor
+  maintainers:
+    - pbsds@hotmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: micro-with-wl-clipboard
+  visiblename: micro
+  version: 2.0.15
+  origversion: null
+  status: newest
+  summary: Modern and intuitive terminal-based text editor
+  maintainers:
+    - pbsds@hotmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
   srcname: micro-with-xclip
   visiblename: micro
   version: 2.0.15
@@ -1120,18 +1128,6 @@
     - pbsds@hotmail.com
   licenses:
     - MIT
-- repo: pkgsrc_2026_2
-  srcname: editors/micro
-  binname: micro
-  visiblename: editors/micro
-  version: 2.0.15
-  origversion: 2.0.15nb3
-  status: newest
-  summary: Modern and intuitive terminal-based text editor
-  maintainers:
-    - sjmulder@netbsd.org
-  categories:
-    - editors
 - repo: openbsd
   srcname: editors/micro
   binname: micro
@@ -1209,24 +1205,24 @@
   categories:
     - Utilities
 - repo: opensuse_leap_15_5
-  subrepo: updates/backports
-  srcname: micro-editor
-  visiblename: micro-editor
-  version: 2.0.13
-  origversion: 2.0.13-bp155.2.3.1
-  status: outdated
-  summary: Micro is a terminal-based text editor that aims to be easy to use and intuitive
-  licenses:
-    - MIT
-  categories:
-    - Productivity/Text/Editors
-- repo: opensuse_leap_15_5
   subrepo: main/oss
   srcname: micro-editor
   visiblename: micro-editor
   version: 2.0.11
   origversion: 2.0.11-bp155.1.6
   status: legacy
+  summary: Micro is a terminal-based text editor that aims to be easy to use and intuitive
+  licenses:
+    - MIT
+  categories:
+    - Productivity/Text/Editors
+- repo: opensuse_leap_15_5
+  subrepo: updates/backports
+  srcname: micro-editor
+  visiblename: micro-editor
+  version: 2.0.13
+  origversion: 2.0.13-bp155.2.3.1
+  status: outdated
   summary: Micro is a terminal-based text editor that aims to be easy to use and intuitive
   licenses:
     - MIT
@@ -1270,12 +1266,83 @@
   summary: A modern and intuitive terminal-based text editor
   maintainers:
     - edward@edwardriley.co.uk
+- repo: pardus_21
+  subrepo: main
+  srcname: micro
+  binnames:
+    - micro
+  visiblename: micro
+  version: 2.0.8
+  origversion: 2.0.8-1
+  status: outdated
+  maintainers:
+    - utkarsh@debian.org
+  categories:
+    - misc
+- repo: parrot
+  subrepo: parrot/main
+  srcname: micro
+  binnames:
+    - micro
+  visiblename: micro
+  version: 2.0.14
+  origversion: 2.0.14-1
+  status: outdated
+  maintainers:
+    - utkarsh@debian.org
+    - nilesh@debian.org
+  categories:
+    - misc
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: micro
+  binnames:
+    - micro
+  visiblename: micro
+  version: 2.0.14
+  origversion: 2.0.14-1
+  status: outdated
+  maintainers:
+    - utkarsh@debian.org
+    - nilesh@debian.org
+  categories:
+    - misc
+- repo: pclinuxos
+  srcname: micro
+  visiblename: micro
+  version: 2.0.15
+  origversion: 2.0.15-1pclos2026
+  status: newest
+  summary: Command line text editor
+  categories:
+    - Editors
+- repo: pclinuxos
+  srcname: micro
+  visiblename: micro
+  version: 2.0.9
+  origversion: 2.0.9-1pclos2021
+  status: legacy
+  summary: Command line text editor
+  categories:
+    - Editors
+- repo: pkgsrc_2026_2
+  srcname: editors/micro
+  binname: micro
+  visiblename: editors/micro
+  version: 2.0.15
+  origversion: 2.0.15nb3
+  status: newest
+  summary: Modern and intuitive terminal-based text editor
+  maintainers:
+    - sjmulder@netbsd.org
+  categories:
+    - editors
 - repo: pkgsrc_2026_3
   srcname: editors/micro
   binname: micro
   visiblename: editors/micro
   version: 2.0.15
-  origversion: 2.0.15nb9
+  origversion: 2.0.15nb10
   status: newest
   summary: Modern and intuitive terminal-based text editor
   maintainers:
@@ -1287,7 +1354,7 @@
   binname: micro
   visiblename: editors/micro
   version: 2.0.15
-  origversion: 2.0.15nb10
+  origversion: 2.0.15nb11
   status: newest
   summary: Modern and intuitive terminal-based text editor
   maintainers:
@@ -1410,7 +1477,7 @@
   subrepo: versions
   binname: micro-nightly
   visiblename: micro-nightly
-  version: nightly-2026-11-23
+  version: nightly-2026-12-14
   origversion: null
   status: outdated
   licenses:
@@ -1423,6 +1490,20 @@
   status: outdated
   maintainers:
     - matt.egger@gmail.com
+  categories:
+    - development
+- repo: slitaz_x86_64
+  srcname: micro
+  binname: micro
+  visiblename: micro
+  version: 2.0.15
+  origversion: null
+  status: newest
+  summary: Micro text editor.
+  maintainers:
+    - paul@slitaz.org
+  licenses:
+    - MIT
   categories:
     - development
 - repo: solus
@@ -1467,28 +1548,6 @@
     - MPL-2.0
   categories:
     - debug
-- repo: stalix
-  srcname: bin/micro
-  binname: bin/micro
-  visiblename: bin/micro
-  version: 2.0.15
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
-- repo: stalix_dev
-  srcname: bin/micro
-  binname: bin/micro
-  visiblename: bin/micro
-  version: 2.0.15
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
 - repo: t2
   srcname: micro
   visiblename: micro
@@ -1513,21 +1572,6 @@
   maintainers:
     - termux@github
 - repo: ubuntu_20_04
-  subrepo: focal/universe
-  srcname: micro
-  binnames:
-    - micro
-  visiblename: micro
-  version: 2.0.1
-  origversion: 2.0.1-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - rajudev@disroot.org
-    - utkarsh@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_20_04
   subrepo: focal-updates/universe
   srcname: micro
   binnames:
@@ -1538,6 +1582,21 @@
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
+    - rajudev@disroot.org
+    - utkarsh@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_20_04
+  subrepo: focal/universe
+  srcname: micro
+  binnames:
+    - micro
+  visiblename: micro
+  version: 2.0.1
+  origversion: 2.0.1-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
     - rajudev@disroot.org
     - utkarsh@debian.org
   categories:
@@ -1591,34 +1650,6 @@
   version: 2.0.14
   origversion: 2.0.14-1
   status: outdated
-  maintainers:
-    - utkarsh@debian.org
-    - nilesh@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_25_10
-  subrepo: questing/universe
-  srcname: micro
-  binnames:
-    - micro
-  visiblename: micro
-  version: 2.0.14
-  origversion: 2.0.14-1
-  status: outdated
-  maintainers:
-    - utkarsh@debian.org
-    - nilesh@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_26_04
-  subrepo: resolute/universe
-  srcname: micro
-  binnames:
-    - micro
-  visiblename: micro
-  version: 2.0.15
-  origversion: 2.0.15-2
-  status: newest
   maintainers:
     - utkarsh@debian.org
     - nilesh@debian.org
