@@ -48,12 +48,12 @@ x install micro
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 4 | 20 | 7 | 7 | 6 |
-| last60d | 2026-10-19 | 0 | 8 | 25 | 15 | 14 | 17 |
-| 90d | 2026-09-19 | 0 | 12 | 41 | 19 | 18 | 24 |
-| last180d | 2026-06-21 | 0 | 33 | 65 | 27 | 32 | 52 |
-| 360d | 2025-12-23 | 1 | 66 | 88 | 81 | 60 | 99 |
-| last720d | 2024-12-28 | 2 | 144 | 118 | 193 | 120 | 340 |
+| 30d | 2026-11-19 | 0 | 4 | 20 | 7 | 7 | 6 |
+| last60d | 2026-10-20 | 0 | 7 | 24 | 14 | 14 | 17 |
+| 90d | 2026-09-20 | 0 | 11 | 39 | 19 | 18 | 24 |
+| last180d | 2026-06-22 | 0 | 33 | 65 | 27 | 32 | 52 |
+| 360d | 2025-12-24 | 1 | 66 | 88 | 80 | 60 | 99 |
+| last720d | 2024-12-29 | 2 | 144 | 118 | 193 | 119 | 339 |
 
 ## Release 资产
 
@@ -96,6 +96,25 @@ x install micro
 | [micro-2.0.15-win64.zip](https://github.com/micro-editor/micro/releases/download/v2.0.15/micro-2.0.15-win64.zip) | 4.9 MiB | `native/win/x64` |
 | [micro-2.0.15-win64.zip.sha](https://github.com/micro-editor/micro/releases/download/v2.0.15/micro-2.0.15-win64.zip.sha) | 89 B | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/micro) 上共有 **132** 个发行版报告此项目。**72** 个 ✅ 已是最新上游版本，**52** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `2.0.15` | ✅ latest |
+| Debian 14 | `2.0.15` | ✅ latest |
+| Debian 13 | `2.0.14` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.0.15` | ✅ latest |
+| Ubuntu 24.04 LTS | `2.0.13` | ⚠️ outdated |
+| Arch | `2.0.15` | ✅ latest |
+| Homebrew | `2.0.15` | ✅ latest |
+| Fedora rawhide | `2.0.15` | ✅ latest |
+| Nix unstable | `2.0.15` | ✅ latest |
+| Void | `2.0.15` | ✅ latest |
+| Alpine edge | `2.0.15` | ✅ latest |
+| openSUSE Tumbleweed | `2.0.15` | ✅ latest |
+
 ## 改进这些数据
 
 micro 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `micro` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -105,4 +124,4 @@ micro 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261218.yml` · 2026-12-18T05:53:16Z._
+_数据快照: `data/card/261219.yml` · 2026-12-19T06:03:38Z._
