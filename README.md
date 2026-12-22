@@ -14,11 +14,11 @@ x install micro
 
 ## Code insight
 
-Total: **28,041** lines of code across **268** files in the top 5 languages.
+Total: **28,064** lines of code across **268** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 21,247 | 2,111 | 3,355 | 98 |
+| Go | 21,270 | 2,111 | 3,358 | 98 |
 | Yaml | 5,303 | 754 | 1,039 | 159 |
 | Lua | 553 | 39 | 73 | 7 |
 | Json | 372 | 0 | 0 | 1 |
@@ -33,27 +33,27 @@ Total: **28,041** lines of code across **268** files in the top 5 languages.
 ## Release
 
 - **Latest**: `nightly` (2025-12-31)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-21
 - **Assets in release**: 36
 
 ## Popularity
 
-- **Stars**: 30,137 · **Forks**: 1,426 · **Open issues**: 2,625 · **Contributors**: 343
+- **Stars**: 30,139 · **Forks**: 1,426 · **Open issues**: 2,625 · **Contributors**: 344
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 934 · **Open PRs**: 204 · **Closed issues**: 1911 · **Open issues**: 714 · **Commits**: 3586
+- **Releases**: 39 · **Merged PRs**: 935 · **Open PRs**: 203 · **Closed issues**: 1911 · **Open issues**: 714 · **Commits**: 3587
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 3 | 20 | 5 | 5 | 4 |
-| last60d | 2026-10-22 | 0 | 7 | 24 | 13 | 14 | 16 |
-| 90d | 2026-09-22 | 0 | 11 | 38 | 19 | 18 | 23 |
-| last180d | 2026-06-24 | 0 | 33 | 66 | 26 | 32 | 50 |
-| 360d | 2025-12-26 | 1 | 66 | 89 | 80 | 57 | 98 |
-| last720d | 2024-12-31 | 2 | 143 | 119 | 192 | 119 | 339 |
+| 30d | 2026-11-22 | 0 | 4 | 18 | 5 | 5 | 5 |
+| last60d | 2026-10-23 | 0 | 8 | 22 | 13 | 14 | 17 |
+| 90d | 2026-09-23 | 0 | 12 | 35 | 18 | 18 | 24 |
+| last180d | 2026-06-25 | 0 | 34 | 65 | 26 | 32 | 51 |
+| 360d | 2025-12-27 | 1 | 67 | 86 | 80 | 57 | 99 |
+| last720d | 2025-01-01 | 2 | 142 | 118 | 192 | 119 | 334 |
 
 ## Release assets
 
@@ -105,4 +105,4 @@ Install metadata for micro lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:09:12Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:46:33Z._
