@@ -38,22 +38,22 @@ Total: **28,064** lines of code across **268** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 30,152 · **Forks**: 1,428 · **Open issues**: 2,625 · **Contributors**: 344
+- **Stars**: 30,158 · **Forks**: 1,432 · **Open issues**: 2,625 · **Contributors**: 344
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 935 · **Open PRs**: 203 · **Closed issues**: 1914 · **Open issues**: 711 · **Commits**: 3587
+- **Releases**: 39 · **Merged PRs**: 935 · **Open PRs**: 208 · **Closed issues**: 1914 · **Open issues**: 711 · **Commits**: 3587
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 3 | 16 | 3 | 4 | 5 |
-| last60d | 2026-10-27 | 0 | 8 | 21 | 13 | 12 | 17 |
-| 90d | 2026-09-27 | 0 | 11 | 33 | 17 | 18 | 24 |
-| last180d | 2026-06-29 | 0 | 32 | 64 | 25 | 32 | 51 |
-| 360d | 2025-12-31 | 1 | 66 | 84 | 80 | 57 | 99 |
-| last720d | 2025-01-05 | 2 | 139 | 117 | 191 | 118 | 329 |
+| 30d | 2026-11-27 | 0 | 3 | 20 | 3 | 4 | 5 |
+| last60d | 2026-10-28 | 0 | 8 | 26 | 13 | 12 | 17 |
+| 90d | 2026-09-28 | 0 | 10 | 38 | 16 | 18 | 24 |
+| last180d | 2026-06-30 | 0 | 32 | 69 | 25 | 31 | 51 |
+| 360d | 2026-01-01 | 0 | 65 | 89 | 80 | 57 | 99 |
+| last720d | 2025-01-06 | 2 | 139 | 122 | 191 | 118 | 325 |
 
 ## Release assets
 
@@ -96,6 +96,25 @@ Total: **28,064** lines of code across **268** files in the top 5 languages.
 | [micro-2.0.15-win64.zip](https://github.com/micro-editor/micro/releases/download/v2.0.15/micro-2.0.15-win64.zip) | 4.9 MiB | `native/win/x64` |
 | [micro-2.0.15-win64.zip.sha](https://github.com/micro-editor/micro/releases/download/v2.0.15/micro-2.0.15-win64.zip.sha) | 89 B | `native/win/x64` |
 
+## Distribution status
+
+Reported by **132** distros on [repology.org](https://repology.org/project/micro). **71** are ✅ on the latest upstream release, **52** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.0.15` | ✅ latest |
+| Debian 14 | `2.0.15` | ✅ latest |
+| Debian 13 | `2.0.14` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.0.15` | ✅ latest |
+| Ubuntu 24.04 LTS | `2.0.13` | ⚠️ outdated |
+| Arch | `2.0.15` | ✅ latest |
+| Homebrew | `2.0.15` | ✅ latest |
+| Fedora rawhide | `2.0.15` | ✅ latest |
+| Nix unstable | `2.0.15` | ✅ latest |
+| Void | `2.0.15` | ✅ latest |
+| Alpine edge | `2.0.15` | ✅ latest |
+| openSUSE Tumbleweed | `2.0.15` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for micro lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `micro` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -105,4 +124,4 @@ Install metadata for micro lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:29:18Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:19:20Z._
